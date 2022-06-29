@@ -35,11 +35,11 @@ Once all parameters are selected for each script, they will be executed one afte
 
 <br>
 
-### Interlimb Coordination Part A
+### Interlimb Coordination - Animal
 
 <br>
 
-This script takes in the InStance text files produced in Gait Analysis to compute gait regularity index, step sequence percent, and phase coupling/interlimb coordination per mouse. First, the Footfall Onsets are calculated. These define when a paw is in stance and its order among the four paws. This is shown by the following two figures:
+This script uses the gait results from multiple clips (of the same test subject presumably) to compute the gait regularity index, step sequence percent, and phase coupling/interlimb coordination. First, the Footfall Onsets are calculated. These define when a paw is in stance and its order among the four paws as shown by the following two figures:
 
 ![FootFall Pattern Bar Graph](https://github.com/Be-bo/VisualGaitLab/blob/master/DevNotes/test1-footfallpatternbar-fig1.png)
 
@@ -96,13 +96,24 @@ The Regularity Index for the combinations of each paw is drawn to a circular his
 
 <br>
 
-**PARAMETERS (minimum 5):**
- 1. Animal ID (Eg. "6-OHDAM#Pre" or "SalineM#Post" etc.)
- 2. HindIpsi InStance Text File (Eg.  "projectfolder\analyzed-videos\video1\gaitsavedstate\HindLeftInStance.txt")
- 3. ForeIpsi InStance Text File
- 4. ForeContra InStance Text File
- 5. HindContra InStance Text File
- 6. [opt.] Output Folder (optional. "out" by default)
+**PARAMETERS (minimum 4):**
+ 1. Output Folder 
+ 2. Animal ID (Eg. "6-OHDAM#Pre" or "SalineM#Post" etc.)
+ 3. Limb order for [HindIpsi, ForeIpsi, ForeContra, HindContra] as a 4-digit integer. (FrontLeft = 0, FrontRight = 1, HindLeft = 2, HindRight = 3)
+ 4. Gait-analyzed video folder
+ 5. [opt.] add as many more video clips as desired.
+ 
+...
+
+<br>
+
+**EXAMPLE PARAMETERS:**
+ - out_mouse
+ - testID
+ - 2013
+ - test_data/test1
+ - test_data/test2
+ - test_data/test3
 
 <br>
 
@@ -113,10 +124,9 @@ The Regularity Index for the combinations of each paw is drawn to a circular his
 
 **NOTES:**
  - Make sure the parameters are in order.
- - You can find InStance Text files in the _analyzed-videos_ folder of your project, under _gaitsavedstate_. For example, 
-`projectfolder\analyzed-videos\video1\gaitsavedstate\HindLeftInStance.txt`
- - Output will go in the "CustomScripts/out/" folder by default if output folder isn't provided.
- - You can run part B right after by specifying "[2] / [1]-phaseval.csv" as the parameter, where [2] is the output folder and [1] is the Animal ID. For example, "out/testID-phaseval.csv".
+ - For the third parameter, the first digit dictates the limb corresponding to the "HindIpsi" limb. If this is the "HindLeft" limb, then the first digit is "2". Use the same method for the remaining digits.
+ - You can use the "Select Video(s)" button to efficiently select gait-analyzed videos.
+ - You can run the "Group" right after by specifying "[2]/[1]-phaseval.csv" as the parameter, where [2] is the output folder and [1] is the Animal ID. For example, "out/testID-phaseval.csv".
 
 
 <br>
@@ -125,11 +135,11 @@ The Regularity Index for the combinations of each paw is drawn to a circular his
 
 <br>
 
-### Interlimb Coordination Part B
+### Interlimb Coordination - Group
 
 <br>
 
-This is the second counterpart to Interlimb Coordination Part A. In this script, phase coupling is averaged withing one condition/group. You can take the Regularity Indices calculated in part A to compare with other outputs (possibly those in the same project) on a compass graph. This will result in six compass graphs for each paw couple.
+This is the second counterpart to Interlimb Coordination Part A (Any of the other interlimb scripts). In this script, phase coupling is averaged withing one condition/group. You can take the Regularity Indices calculated in part A to compare with other outputs (possibly those in the same project) on a compass graph. This will result in six compass graphs for each paw couple.
 
 ![Hindlimbs Compass Graph](https://github.com/Be-bo/VisualGaitLab/blob/master/DevNotes/Hindlimbs.png)
 
@@ -157,5 +167,94 @@ This is the second counterpart to Interlimb Coordination Part A. In this script,
 
 **NOTES:**
  - Make sure the parameters are in order.
- - Unlike part A, please provide an output folder.
  - You can run this script right after part A by specifying "[outputFolder]/[animalID]-phaseval.csv" as a parameter. For example, "out/testID-phaseval.csv".
+
+
+<br>
+
+---
+
+<br>
+
+### Interlimb Coordination - Clip
+
+<br>
+
+This script (similar to _InterlimbCoordAnimal_) calculates the gait regularity index, step sequence percent, and phase coupling, but only for a single video clip. All outputs are calculated identically to the _InterlimbCoordAnimal_ Script.
+
+<br>
+
+
+**AUTHORS:**
+ - Original MATLAB script by Linda Kim
+ - Python Adaptation by Zahra Ghavasieh
+
+<br>
+
+**PARAMETERS (minimum 5):**
+ 1. Animal ID (Eg. 6-OHDAM#Pre or SalineM#Post etc.)
+ 2. HindIpsi InStance Text File
+ 3. ForeIpsi InStance Text File
+ 4. ForeContra InStance Text File
+ 5. HindContra InStance Text File
+ 6. [opt.] Output Folder (optional. "out" by default)
+
+<br>
+
+**EXAMPLE PARAMETERS:**
+ - testID
+ - test_data/test2/HindLeftInStance.txt 
+ - test_data/test2/FrontLeftInStance.txt 
+ - test_data/test2/FrontRightInStance.txt 
+ - test_data/test2/HindRightInStance.txt
+ - C:/Users/Judgy/OneDrive/Desktop/output
+
+<br>
+
+**NOTES:**
+ - Make sure the parameters are in order.
+ - Output will go in the "CustomScripts/out/" folder by default if output folder isn't provided.
+ - You can run either the "Group" or "JoinClips" scripts right after by specifying "[2]/[1]-phaseval.csv" as the parameter, where [2] is the output folder and [1] is the Animal ID. For example, "out/testID-phaseval.csv".
+
+
+<br>
+
+---
+
+<br>
+
+### Interlimb Coordination - Join Clips
+
+<br>
+
+Combines multiple clip results to achieve results of _interlimbCoordAnimal_.
+Joins the phasevalues obtained in individual clips and plots the circular density plots per limb pair.
+
+<br> 
+
+**AUTHORS:**
+ - Original MATLAB script by Linda Kim
+ - Python Adaptation by Zahra Ghavasieh
+
+<br> 
+
+**PARAMETERS (minimum 2):**
+ 1. Output Folder
+ 2. CSV file output from the "Clip" script. ([ID]-phaseval.csv)
+ 3. [opt.] add as many more CSV file outputs from the "Clip" script as desired.
+ ...
+
+<br> 
+
+**EXAMPLE PARAMETERS:**
+ - out_testID 
+ - out/test1/testID-phaseval.csv 
+ - out/test2/testID-phaseval.csv 
+ - out/test3/testID-phaseval.csv
+
+<br> 
+
+**NOTES:**
+ - Make sure the parameters are in order.
+ - You can run this script right after the "Clip" script by specifying "[outputFolder]/[animalID]-phaseval.csv" as a parameter. For example, "out/testID-phaseval.csv".
+ 
