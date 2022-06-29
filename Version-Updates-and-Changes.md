@@ -15,7 +15,7 @@
 
 <br>
 
-### V2.4
+### V2.4 `[stable]`
 - Released on October 16th, 2021 ([GitHub Link][6])
 - Updates:
     - You can specify a custom project path
@@ -40,7 +40,7 @@
 
 <br>
 
-### V2.2 `[stable]`
+### V2.2 
 - Released on May 31st, 2021 ([GitHub Link][2])
 - Updates:
     - Millimeters per Pixel Ratio Corrected 
