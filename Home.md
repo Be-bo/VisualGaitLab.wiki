@@ -7,13 +7,13 @@
  - We recommend downloading the "stable" version `(v2.5.2)` for the majority of users. The "latest" version `(v2.6)` contains the most recent changes, and might not be as reliable.
  - Both of these installers can be downloaded from the files section: https://osf.io/2ydzn/files/
  - Any other specific version can be found on the GitHub Page: https://github.com/Be-bo/VisualGaitLab 
- - Please check the **Common Errors Wiki Page** or contact zahra@whelanlab.org if you encounter any bugs/issues. Thank you!
+ - Please check the **Common Errors Wiki Page** or contact ghavasiehz@gmail.com if you encounter any bugs/issues. Thank you!
 
 <br>
 
 #### READ BEFORE INSTALLATION
 
- - The software is **provided as is**. It should be run on a workstation with **at least 8GB of VRAM** (dedicated GPU memory). **Otherwise**, on less powerful workstations, **reliability might suffer**. Refer to the **Tips & Issues Wiki Page** for more information.
+ - The software is **provided as is**. It should be run on a workstation with **at least 8GB of VRAM** (dedicated GPU memory). **Otherwise**, on less powerful workstations, **reliability might suffer**. 
  - For gait analysis, all of your videos need to have a ruler/distance reference visible within them (so that VGL's gait analysis can translate from pixels to cm).
 
 <br>
