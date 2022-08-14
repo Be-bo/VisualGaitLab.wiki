@@ -7,9 +7,11 @@
 <br>
 
 ### Installation Hang
-- **Partially fixed as of 2.5.1**
+- **Fixed as of 2.5.2**
 
-VisualGaitLab has been using a deprecated versions of Miniconda3 and DeepLabCut for a long time. This has led to recent installation issues where the program is frozen in its installation state. After the _v2.5.1_ patch, the installation proceeds as intended, and has a new debugging during installation feature. However, DeepLabCut is still not installed properly so all its related functions are currently unusable. These include steps from *creating a project* and *adding videos* all the way to *analyzing videos*. The current solution is to perform these actions using the DeepLabCut software, then importing the already created project into VGL for Gait Analysis. 
+VisualGaitLab has been using a deprecated versions of Miniconda3 and DeepLabCut for a long time. This has led to recent installation issues where the program is frozen in its installation state. After the _v2.5.2_ patch, the installation proceeds as intended, and has a new debugging during installation feature. If you are experiencing issues with installation, make sure that Miniconda is installing properly. If upon trying to activate conda in the debugger window you see a _"failed to create process"_ line, then you may need to try to change the Miniconda installation folder to a path that does not contain any spaces. The rest of the installation procedure will continue smoothly afterwards.
+
+
 
 
 <br>
