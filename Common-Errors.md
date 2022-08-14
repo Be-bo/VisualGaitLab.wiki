@@ -35,6 +35,18 @@ If this is the case, install the snappy module in the same anaconda prompt windo
 
 <br>
 
+### Failed to Create Process
+This error may happen while trying to activate Conda either during installation or while performing DeepLabCut functions in VGL. This is simply due to Miniconda being installed in a folder whose path contains spaces; for example, "C:/Program Files (x86)/...".
+
+To resolve this issue: 
+
+1. Please locate and remove the Miniconda3 folder that was installed with VGL. (This is usually in the "C:/Program Files (x86)/VisualGaitLab/" directory)
+2. Make sure you have version of v2.5.2 or above and launch VisualGaitLab to trigger the installation.
+3. Upon reaching the Miniconda Directory Selection Dialogue, please choose a new folder that doesn't contain any spaces in its path and continue the installation as usual. Please turn on the installation debugger to make sure Miniconda is installed properly.
+4. Finally, open the "settings.txt" file in the "C:/Program Files (x86)/VisualGaitLab/" directory and make sure the miniconda folder is set to the new directory in which you installed Miniconda.
+
+<br>
+
 ### File Does not Exist Error
 If you have moved the project folder to another directory, make sure to update the project path in the .yaml file:
 1. Open the .yaml file 
