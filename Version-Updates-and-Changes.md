@@ -3,8 +3,27 @@
 ---
 
 
+### V2.6 `[latest]`
+- Released on August 13, 2022([GitHub Link][9])
+- Updates:
+    - A Framerate (FPS) parameter was added to the Input Window for Gait Analysis. Normally, this value is calculated automatically by using the video properties (number of frames / length of the video). However, if the video is manipulated (sped up or slowed down), this value will be inaccurate. Therefore, we have added this FPS parameter to receive the true framerate for accurate Gait calculations.
 
-### V2.5 `[latest]`
+
+<br>
+
+### V2.5.2 `[stable]`
+- Released on July 30, 2022 ([GitHub Link][8])
+- Updates:
+    - A debug mode for installation was added to help with further issues involving installation. Please see the **Bug Reports Wiki Page** for more information and common issues with installation. 
+- Bug Report Summary:
+    - Fixed hanging installation bug. Libraries were unable to install properly due to the outdated conda version.
+    - Fixed the issue arising from the project path being in a different folder from the default
+
+
+<br>
+
+
+### V2.5 
 - Released on March 1, 2022 ([GitHub Link][7])
 - Updates:
     - A new "Post Analysis" Tab was added.
@@ -15,7 +34,7 @@
 
 <br>
 
-### V2.4 `[stable]`
+### V2.4 
 - Released on October 16th, 2021 ([GitHub Link][6])
 - Updates:
     - You can specify a custom project path
@@ -112,3 +131,5 @@
   [5]: https://github.com/Be-bo/VisualGaitLab/releases/tag/v2.3
   [6]: https://github.com/Be-bo/VisualGaitLab/releases/tag/v2.4 
   [7]: https://github.com/Be-bo/VisualGaitLab/releases/tag/v2.5 
+  [8]: https://github.com/Be-bo/VisualGaitLab/releases/tag/v2.5.2 
+  [9]: https://github.com/Be-bo/VisualGaitLab/releases/tag/v2.6 
