@@ -4,10 +4,10 @@
 
 #### STABLE VS LATEST 
 
- - We recommend downloading the "stable" version `(v2.2)` for the majority of users. The "latest" version `(v2.5)` contains the most recent changes, and might not be as reliable.
+ - We recommend downloading the "stable" version `(v2.5.2)` for the majority of users. The "latest" version `(v2.6)` contains the most recent changes, and might not be as reliable.
  - Both of these installers can be downloaded from the files section: https://osf.io/2ydzn/files/
  - Any other specific version can be found on the GitHub Page: https://github.com/Be-bo/VisualGaitLab 
- - Please check the **Tips & Issues Wiki Page** or contact zahra@whelanlab.org if you encounter any bugs/issues. Thank you!
+ - Please check the **Common Errors Wiki Page** or contact zahra@whelanlab.org if you encounter any bugs/issues. Thank you!
 
 <br>
 
